@@ -1,0 +1,150 @@
+{
+  "year": 2025,
+  "legal_basis": "SKB Menteri Agama, Menteri Ketenagakerjaan, dan Menteri PANRB Nomor 1017 Tahun 2024, Nomor 2 Tahun 2024, Nomor 2 Tahun 2024; cuti bersama 18 Agustus 2025 ditambahkan lewat SKB perubahan (Agustus 2025)",
+  "sources": [
+    "https://setkab.go.id/pemerintah-tetapkan-hari-libur-nasional-dan-cuti-bersama-tahun-2025/",
+    "https://www.kemenkopmk.go.id/pemerintah-tetapkan-cuti-bersama-18-agustus-2025-untuk-peringatan-hut-ke-80-ri"
+  ],
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "Tahun Baru 2025 Masehi",
+      "type": "libur_nasional"
+    },
+    {
+      "date": "2025-01-27",
+      "name": "Isra Mikraj Nabi Muhammad saw.",
+      "type": "libur_nasional"
+    },
+    {
+      "date": "2025-01-28",
+      "name": "Tahun Baru Imlek 2576 Kongzili",
+      "type": "cuti_bersama"
+    },
+    {
+      "date": "2025-01-29",
+      "name": "Tahun Baru Imlek 2576 Kongzili",
+      "type": "libur_nasional"
+    },
+    {
+      "date": "2025-03-28",
+      "name": "Hari Suci Nyepi (Tahun Baru Saka 1947)",
+      "type": "cuti_bersama"
+    },
+    {
+      "date": "2025-03-29",
+      "name": "Hari Suci Nyepi (Tahun Baru Saka 1947)",
+      "type": "libur_nasional"
+    },
+    {
+      "date": "2025-03-31",
+      "name": "Idulfitri 1446 Hijriah",
+      "type": "libur_nasional"
+    },
+    {
+      "date": "2025-04-01",
+      "name": "Idulfitri 1446 Hijriah",
+      "type": "libur_nasional"
+    },
+    {
+      "date": "2025-04-02",
+      "name": "Idulfitri 1446 Hijriah",
+      "type": "cuti_bersama"
+    },
+    {
+      "date": "2025-04-03",
+      "name": "Idulfitri 1446 Hijriah",
+      "type": "cuti_bersama"
+    },
+    {
+      "date": "2025-04-04",
+      "name": "Idulfitri 1446 Hijriah",
+      "type": "cuti_bersama"
+    },
+    {
+      "date": "2025-04-07",
+      "name": "Idulfitri 1446 Hijriah",
+      "type": "cuti_bersama"
+    },
+    {
+      "date": "2025-04-18",
+      "name": "Wafat Yesus Kristus",
+      "type": "libur_nasional"
+    },
+    {
+      "date": "2025-04-20",
+      "name": "Kebangkitan Yesus Kristus (Paskah)",
+      "type": "libur_nasional"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "Hari Buruh Internasional",
+      "type": "libur_nasional"
+    },
+    {
+      "date": "2025-05-12",
+      "name": "Hari Raya Waisak 2569 BE",
+      "type": "libur_nasional"
+    },
+    {
+      "date": "2025-05-13",
+      "name": "Hari Raya Waisak 2569 BE",
+      "type": "cuti_bersama"
+    },
+    {
+      "date": "2025-05-29",
+      "name": "Kenaikan Yesus Kristus",
+      "type": "libur_nasional"
+    },
+    {
+      "date": "2025-05-30",
+      "name": "Kenaikan Yesus Kristus",
+      "type": "cuti_bersama"
+    },
+    {
+      "date": "2025-06-01",
+      "name": "Hari Lahir Pancasila",
+      "type": "libur_nasional"
+    },
+    {
+      "date": "2025-06-06",
+      "name": "Iduladha 1446 Hijriah",
+      "type": "libur_nasional"
+    },
+    {
+      "date": "2025-06-09",
+      "name": "Iduladha 1446 Hijriah",
+      "type": "cuti_bersama"
+    },
+    {
+      "date": "2025-06-27",
+      "name": "1 Muharam Tahun Baru Islam 1447 Hijriah",
+      "type": "libur_nasional"
+    },
+    {
+      "date": "2025-08-17",
+      "name": "Proklamasi Kemerdekaan",
+      "type": "libur_nasional"
+    },
+    {
+      "date": "2025-08-18",
+      "name": "HUT ke-80 Kemerdekaan Republik Indonesia",
+      "type": "cuti_bersama"
+    },
+    {
+      "date": "2025-09-05",
+      "name": "Maulid Nabi Muhammad saw.",
+      "type": "libur_nasional"
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Kelahiran Yesus Kristus",
+      "type": "libur_nasional"
+    },
+    {
+      "date": "2025-12-26",
+      "name": "Kelahiran Yesus Kristus",
+      "type": "cuti_bersama"
+    }
+  ]
+}

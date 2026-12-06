@@ -1,5 +1,5 @@
 """Indonesian national holidays (libur nasional) and cuti bersama, per SKB 3 Menteri."""
-from _future_ import annotations
+from __future__ import annotations
 
 import json
 from dataclasses import dataclass
@@ -7,11 +7,11 @@ from datetime import date
 from functools import lru_cache
 from importlib import resources
 
-_all_ = [
+__all__ = [
     "Holiday", "holidays", "get_holiday", "is_holiday",
-    "is_working_day", "next_holiday", "available_years",
+    "is_working_day", "next_holiday", "available_years", "__version__",
 ]
-_version_ = "0.1.0"
+__version__ = "0.1.0"
 
 
 @dataclass(frozen=True)
@@ -26,13 +26,13 @@ class Holiday:
 
 
 def available_years() -> list[int]:
-    folder = resources.files(_package_) / "data"
+    folder = resources.files(__package__) / "data"
     return sorted(int(p.name[:-5]) for p in folder.iterdir() if p.name.endswith(".json"))
 
 
 @lru_cache(maxsize=None)
 def _load(year: int) -> tuple[Holiday, ...]:
-    path = resources.files(_package_) / "data" / f"{year}.json"
+    path = resources.files(__package__) / "data" / f"{year}.json"
     if not path.is_file():
         raise ValueError(f"No data for {year}. Available years: {available_years()}")
     raw = json.loads(path.read_text(encoding="utf-8"))
