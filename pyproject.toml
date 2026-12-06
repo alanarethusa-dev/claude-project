@@ -7,7 +7,7 @@ name = "libur-indonesia"
 version = "0.1.0"
 description = "Indonesian national holidays and cuti bersama, from the official SKB 3 Menteri"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "alanarethusa-dev" }]
 keywords = ["indonesia", "holidays", "libur nasional", "cuti bersama", "hari libur", "calendar"]

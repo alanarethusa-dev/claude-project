@@ -2,7 +2,7 @@
 
 Indonesian public holidays (**hari libur nasional**) and collective leave days (**cuti bersama**) for Python, taken from the official *Surat Keputusan Bersama (SKB) 3 Menteri*: the Minister of Religious Affairs, the Minister of Manpower, and the Minister of Administrative and Bureaucratic Reform.
 
-- No dependencies, pure Python 3.9+
+- No dependencies, pure Python 3.10+
 - Data shipped as plain JSON, one file per year, each with its legal basis and source links
 - Typed (`py.typed`)
 
