@@ -26,6 +26,7 @@ libur.is_holiday(date(2026, 12, 24))                              # True (cuti b
 libur.is_holiday(date(2026, 12, 24), include_cuti_bersama=False)  # False
 
 libur.is_working_day(date(2026, 8, 18))      # True (Mon-Fri and not a holiday)
+libur.working_days_between(date(2026, 8, 17), date(2026, 8, 21))  # 4 (Mon Aug 17 is a holiday)
 libur.next_holiday(date(2026, 12, 25))       # Holiday(date=2027-01-01, name='Tahun Baru 2027 Masehi', ...)
 
 for h in libur.holidays(2027):

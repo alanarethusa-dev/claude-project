@@ -3,13 +3,13 @@ from __future__ import annotations
 
 import json
 from dataclasses import dataclass
-from datetime import date
+from datetime import date, timedelta
 from functools import lru_cache
 from importlib import resources
 
 __all__ = [
     "Holiday", "holidays", "get_holiday", "is_holiday",
-    "is_working_day", "next_holiday", "available_years", "__version__",
+    "is_working_day", "working_days_between", "next_holiday", "available_years", "__version__",
 ]
 __version__ = "0.1.0"
 
@@ -64,6 +64,22 @@ def is_holiday(d: date, include_cuti_bersama: bool = True) -> bool:
 def is_working_day(d: date, include_cuti_bersama: bool = True) -> bool:
     """True if d is Monday to Friday and not a holiday."""
     return d.weekday() < 5 and not is_holiday(d, include_cuti_bersama)
+
+
+def working_days_between(start: date, end: date, include_cuti_bersama: bool = True) -> int:
+    """Number of working days from start to end, both inclusive. Returns 0 if end < start."""
+    if end < start:
+        return 0
+    for year in range(start.year, end.year + 1):
+        _load(year)
+    count = 0
+    current = start
+    step = timedelta(days=1)
+    while current <= end:
+        if is_working_day(current, include_cuti_bersama):
+            count += 1
+        current += step
+    return count
 
 
 def next_holiday(after: date | None = None, include_cuti_bersama: bool = True) -> Holiday | None:
